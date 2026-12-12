@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-gguf-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI-GGUF with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "2.0.1"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-gguf-offline"
+Upstream = "https://github.com/city96/ComfyUI-GGUF"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI-GGUF (Offline)"
+Icon = ""
