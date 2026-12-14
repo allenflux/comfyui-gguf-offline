@@ -1,4 +1,4 @@
-# ComfyUI-GGUF · 接线图册
+# GGUF · 接线图册
 
 [返回节点索引](../README.md#catalog)
 
@@ -17,15 +17,7 @@
 
 工作流标识 `CLIPLoaderGGUF`　·　菜单 `bootleg`
 
-```mermaid
-flowchart LR
-    N["CLIPLoader (GGUF)"]
-    A["clip_name · COMBO<br/>type · COMBO"] -->|必填| N
-    N -->|输出| Z["CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![CLIPLoader (GGUF) · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -39,15 +31,7 @@ flowchart LR
 
 工作流标识 `DualCLIPLoaderGGUF`　·　菜单 `bootleg`
 
-```mermaid
-flowchart LR
-    N["DualCLIPLoader (GGUF)"]
-    A["clip_name1 · COMBO<br/>clip_name2 · COMBO<br/>type · COMBO"] -->|必填| N
-    N -->|输出| Z["CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![DualCLIPLoader (GGUF) · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -62,15 +46,7 @@ flowchart LR
 
 工作流标识 `QuadrupleCLIPLoaderGGUF`　·　菜单 `bootleg`
 
-```mermaid
-flowchart LR
-    N["QuadrupleCLIPLoader (GGUF)"]
-    A["clip_name1 · COMBO<br/>clip_name2 · COMBO<br/>clip_name3 · COMBO<br/>clip_name4 · COMBO"] -->|必填| N
-    N -->|输出| Z["CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![QuadrupleCLIPLoader (GGUF) · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -86,15 +62,7 @@ flowchart LR
 
 工作流标识 `TripleCLIPLoaderGGUF`　·　菜单 `bootleg`
 
-```mermaid
-flowchart LR
-    N["TripleCLIPLoader (GGUF)"]
-    A["clip_name1 · COMBO<br/>clip_name2 · COMBO<br/>clip_name3 · COMBO"] -->|必填| N
-    N -->|输出| Z["CLIP"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![TripleCLIPLoader (GGUF) · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -109,15 +77,7 @@ flowchart LR
 
 工作流标识 `UnetLoaderGGUF`　·　菜单 `bootleg`
 
-```mermaid
-flowchart LR
-    N["Unet Loader (GGUF)"]
-    A["unet_name · COMBO"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Unet Loader (GGUF) · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -130,15 +90,7 @@ flowchart LR
 
 工作流标识 `UnetLoaderGGUFAdvanced`　·　菜单 `bootleg`
 
-```mermaid
-flowchart LR
-    N["Unet Loader (GGUF/Advanced)"]
-    A["dequant_dtype · COMBO<br/>patch_dtype · COMBO<br/>patch_on_device · BOOLEAN<br/>unet_name · COMBO"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Unet Loader (GGUF/Advanced) · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
